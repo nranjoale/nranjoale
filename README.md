@@ -1,4 +1,6 @@
-<h1 align="center">Alejandro Naranjo Gallego</h1>
+<p align="center">
+  <img src="assets/banner.png" alt="Alejandro Naranjo Gallego, Desarrollador Java Junior" width="100%" />
+</p>
 
 <p align="center">
   Desarrollador Backend en formación · Java y Spring Boot · PostgreSQL
@@ -20,7 +22,7 @@ Me interesa entender cómo está hecho un sistema por dentro: cómo se modelan l
 ## Sobre mí
 
 - Técnico en Programación de Software, SENA CEAI Salomia, Cali (2024).
-- Aprendiz en sistemas en Massy Motors Premium (Mercedes-Benz), de enero a julio de 2025.
+- Aprendiz en sistemas en Massy Motors Premium (Mercedes-Benz), de enero a junio de 2025.
 - Aprendiz SENA en Neex Corporation, en soporte de iAgree, su aplicación de cobranzas. Trabajo sobre todo con la base de datos y también reviso código y pruebas de la aplicación para resolver los casos en menos tiempo.
 - Estudio el tecnólogo en Análisis y Desarrollo de Software en el SENA.
 - Me interesan la arquitectura de software, las bases de datos y las buenas prácticas de desarrollo.
@@ -34,11 +36,11 @@ Java es el lenguaje en el que más me he enfocado. Además de DentalDent, estudi
 | Backend | Java, Spring Boot, Spring Security, Spring Data JPA |
 | Bases de datos | PostgreSQL, SQL, Flyway |
 | Pruebas | JUnit 5, Mockito |
-| Herramientas | Git, GitHub |
+| Herramientas | Git, GitHub, Postman |
 | En aprendizaje | Docker, GitHub Actions |
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,spring,postgres,git,github,docker" alt="Java, Spring, PostgreSQL, Git, GitHub y Docker" />
+  <img src="https://skillicons.dev/icons?i=java,spring,postgres,git,github,postman,docker" alt="Java, Spring, PostgreSQL, Git, GitHub, Postman y Docker" />
 </p>
 
 ## Proyecto destacado: DentalDent
