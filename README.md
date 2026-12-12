@@ -25,7 +25,7 @@ Me interesa entender cómo está hecho un sistema por dentro: cómo se modelan l
 - Estudio el tecnólogo en Análisis y Desarrollo de Software en el SENA.
 - Me interesan la arquitectura de software, las bases de datos y las buenas prácticas de desarrollo.
 
-Java es el lenguaje en el que más me he enfocado. Además de DentalDent, sigo un plan de estudio propio de 14 semanas de Java y Spring Boot, con un laboratorio aparte donde practico pruebas, seguridad y diseño de APIs con las versiones actuales del lenguaje.
+Java es el lenguaje en el que más me he enfocado. Además de DentalDent, estudio en casa todos los días por mi cuenta, con Platzi, gracias a la beca Mi Cali Beca.
 
 ## Tecnologías
 
@@ -65,7 +65,7 @@ DentalDent es un sistema de gestión para clínicas odontológicas pequeñas. Lo
 - Despliegue con Docker Compose y Caddy en una máquina virtual de pruebas.
 - Integraciones con Resend para el correo, la API de WhatsApp Business y Firebase Cloud Messaging.
 
-**Cómo trabajo en él.** Desarrollo DentalDent con agentes de IA siguiendo reglas escritas en el repositorio: cada cambio llega por pull request con sus pruebas, cada decisión queda registrada y la documentación se mantiene coherente con el código. Mi papel es definir qué se construye, revisar cada cambio, probarlo y decidir qué entra.
+**Cómo trabajo en él.** Desarrollo DentalDent con agentes de IA siguiendo reglas escritas en el repositorio: cada cambio llega por pull request con sus pruebas, cada decisión queda registrada y la documentación se mantiene coherente con el código. Mi papel es definir qué se construye, revisar lo que propone la IA, corregir las decisiones que no convencen y cuidar que el código se pueda mantener, probarlo y decidir qué entra.
 
 **En qué va.** Las funciones principales ya funcionan y probé con mi propio teléfono los recordatorios por WhatsApp, el correo y las notificaciones. Ahora trabajo en dejarlo listo para operar en la clínica: copias de seguridad fuera del servidor, un manual de continuidad y pruebas de carga.
 
@@ -88,5 +88,6 @@ DentalDent es un sistema de gestión para clínicas odontológicas pequeñas. Lo
 
 ## Contacto
 
+- Correo: [alejonaranjo2007@gmail.com](mailto:alejonaranjo2007@gmail.com)
 - LinkedIn: [alejandro-naranjo-gallego](https://www.linkedin.com/in/alejandro-naranjo-gallego)
 - GitHub: [nranjoale](https://github.com/nranjoale)
