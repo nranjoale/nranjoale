@@ -27,7 +27,9 @@ jobs:
 
       - name: Publicar en la rama output
         run: |
-          cd dist
+          mkdir salida
+          cp dist/*.svg salida/
+          cd salida
           git init -q -b output
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
