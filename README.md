@@ -84,6 +84,12 @@ DentalDent es un sistema de gestión para clínicas odontológicas pequeñas. Lo
 
 ## Actividad en GitHub
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nranjoale/nranjoale/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/nranjoale/nranjoale/output/github-snake.svg" />
+  <img src="https://raw.githubusercontent.com/nranjoale/nranjoale/output/github-snake.svg" alt="Animación de mis contribuciones en GitHub" />
+</picture>
+
 <p>
   <img src="https://streak-stats.demolab.com?user=nranjoale&hide_border=true&theme=transparent" alt="Racha de contribuciones" />
 </p>
